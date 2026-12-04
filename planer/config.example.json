@@ -1,0 +1,17 @@
+{
+ "shopify": {
+  "shop": "",
+  "admin_token": ""
+ },
+ "metricool": {
+  "user_id": "",
+  "user_token": "",
+  "blog_id": ""
+ },
+ "cloudflare": {
+  "host_url": "",
+  "host_ordner": ""
+ },
+ "zeitzone": "Europe/Vienna",
+ "text_zusatz": "📌 Save this for your next owambe.\n✨ Opening soon — join The Circle, link in bio."
+}

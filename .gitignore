@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# echte Zugangsdaten und echte Plaene bleiben lokal
+config.json
+planer/config.json
+secrets*.json
+.env
+planer/plan.json
+planer/medien.json
+planer/host/
+planer/medien/
+# Medien nie einchecken
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png

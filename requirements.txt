@@ -1,0 +1,4 @@
+# Keine externen Pakete noetig - nur die Python-Standardbibliothek (>= 3.9).
+# Optional fuer die Tests:
+pytest>=7
+# Optional fuer den Cloudflare-Ausweichweg des Planers: ffmpeg im PATH und Node (npx wrangler)

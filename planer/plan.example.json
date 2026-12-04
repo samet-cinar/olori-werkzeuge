@@ -1,0 +1,37 @@
+[
+ {
+  "name": "TikTok Stoff-Reel 1",
+  "datum": "2027-01-11",
+  "uhrzeit": "16:00",
+  "kanaele": ["tiktok"],
+  "medien": ["medien/reels/reel-01.mp4"],
+  "text": "texte/reel-01.caption.txt",
+  "kommentar": "texte/reel-01.first-comment.txt"
+ },
+ {
+  "name": "Feed-Karussell Burgund",
+  "datum": "2027-01-12",
+  "uhrzeit": "18:00",
+  "kanaele": ["instagram", "facebook"],
+  "medien": ["medien/feed/bild-1.jpg", "medien/feed/bild-2.jpg", "medien/feed/bild-3.jpg"],
+  "text": "Platzhalter-Text fuer den Beitrag (direkt im Plan statt als Datei).",
+  "kommentar": "Platzhalter fuer den ersten Kommentar."
+ },
+ {
+  "name": "Reel Stoff 1",
+  "datum": "2027-01-13",
+  "uhrzeit": "12:00",
+  "kanaele": ["instagram"],
+  "medien": ["medien/reels/reel-01.mp4"],
+  "text": "texte/reel-01.caption.txt"
+ },
+ {
+  "name": "Schon erledigter Beitrag",
+  "datum": "2027-01-14",
+  "uhrzeit": "16:00",
+  "kanaele": ["tiktok"],
+  "medien": ["medien/reels/reel-02.mp4"],
+  "text": "wird uebersprungen, weil erledigt",
+  "erledigt": true
+ }
+]
